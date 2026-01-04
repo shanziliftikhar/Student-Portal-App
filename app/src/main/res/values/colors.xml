@@ -1,0 +1,7 @@
+<resources>
+    <color name="sp_primary">#1E88E5</color>
+    <color name="sp_primary_dark">#1565C0</color>
+    <color name="sp_secondary">#26A69A</color>
+    <color name="sp_bg">#F6F7FB</color>
+    <color name="sp_text">#1F2937</color>
+</resources>
